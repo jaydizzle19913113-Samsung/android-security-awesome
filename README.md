@@ -313,3 +313,5 @@ Your contributions are always welcome!
 ```
 
 This repository has been cited in [10+ papers](https://scholar.google.com/scholar?q=github.com%2Fashishb%2Fandroid-security-awesome)
+sudo add-apt-repository ppa:ettusresearch/uhd
+sudo apt-get update
